@@ -1,7 +1,8 @@
 {
   "features": {
     "cubed": true,
-    "hive": true
+    "hive": true,
+    "notion": true
   },
-  "updated": "2026-12-27T23:36:44"
+  "updated": "2026-12-29T13:20:57"
 }
